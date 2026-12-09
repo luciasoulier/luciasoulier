@@ -2,7 +2,7 @@
 
 💻 **Computer Engineering Student**
 </p>
-Currently studying in Universidad de la República, where i have already completed 3 years of my career. I'm passionate about software development, object-orientated programming and problem solving. Open to job opportunities and eager to gain professional experience.
+Currently studying at Universidad de la República, where I have already completed 3 years of my career. I'm passionate about software development, object-oriented programming and problem solving. Open to job opportunities and eager to gain professional experience.
 
 ### Skills & Techs
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white)
