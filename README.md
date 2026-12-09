@@ -1,10 +1,9 @@
-## Hi, I'm Lucía👋
+## Hola, soy Lucía👋
 
-💻 **Computer Engineering Student**
-</p>
-Currently studying at Universidad de la República, where I have already completed 3 years of my career. I'm passionate about software development, object-oriented programming and problem solving. Open to job opportunities and eager to gain professional experience.
+💻 **Analista en Computación**
+Actualmente, me encuentro terminando mis estudios en Ingeniería en Computación, en la Universidad de la República. Me interesa el desarrollo de software, la programación orientada a objetos y la resolución de problemas. Estoy en búsqueda de mi primer experiencia laboral, me gustaría aplicar lo aprendido en estos años de estudio en el ámbito profesional.
 
-### Skills & Techs
+### Tecnologías
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-DD0031?style=for-the-badge&logo=python&logoColor=white)
 ![C](https://img.shields.io/badge/C-239120?style=for-the-badge&logo=c&logoColor=white)
@@ -13,5 +12,5 @@ Currently studying at Universidad de la República, where I have already complet
 ![CSS](https://img.shields.io/badge/CSS-2CA5E0?style=for-the-badge&logo=css&logoColor=white)
 ![HTML](https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logoColor=white)
 
-### Contact me
+### Contacto
 [![Gmail](https://img.shields.io/badge/-lucia.soulier@gmail.com-333333?style=flat-square&logo=Gmail&logoColor=white&link=mailto:lucia.soulier@gmail.com)](mailto:lucia.soulier@gmail.com)
