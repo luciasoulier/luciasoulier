@@ -1,6 +1,7 @@
 ## Hola, soy Lucía👋
 
 💻 **Analista en Computación**
+</p>
 Actualmente, me encuentro terminando mis estudios en Ingeniería en Computación, en la Universidad de la República. Me interesa el desarrollo de software, la programación orientada a objetos y la resolución de problemas. Estoy en búsqueda de mi primer experiencia laboral, me gustaría aplicar lo aprendido en estos años de estudio en el ámbito profesional.
 
 ### Tecnologías
