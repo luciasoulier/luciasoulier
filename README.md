@@ -12,6 +12,3 @@ Actualmente me encuentro terminando mis estudios en Ingeniería en Computación,
 ![Bootstrap](https://img.shields.io/badge/Bootstrap-563D7C?style=for-the-badge&logo=bootstrap&logoColor=white)
 ![CSS](https://img.shields.io/badge/CSS-2CA5E0?style=for-the-badge&logo=css&logoColor=white)
 ![HTML](https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logoColor=white)
-
-### Contacto
-[![Gmail](https://img.shields.io/badge/-lucia.soulier@gmail.com-333333?style=flat-square&logo=Gmail&logoColor=white&link=mailto:lucia.soulier@gmail.com)](mailto:lucia.soulier@gmail.com)
